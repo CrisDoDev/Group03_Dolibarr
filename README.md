@@ -13,7 +13,17 @@ Dự án kiểm thử tự động các chức năng của hệ thống **Doliba
 
 Các Automation Test Case tập trung kiểm tra thao tác CRUD (Create, Read, Update, Delete), dữ liệu đầu vào và các quy tắc nghiệp vụ.
 
-## 2. Cấu trúc thư mục
+## 2. Thành viên và phân công chức năng
+
+| STT | MSSV | Họ và tên | Chức năng phụ trách |
+| --- | --- | --- | --- |
+| 1 | 23130250 | Đỗ Minh Phước | Third Parties, Products, Projects |
+| 2 | 23130372 | Trần Anh Tuấn | Contacts, Services, Categories/Tags |
+| 3 | 23130139 | Vũ Quang Huy | Project Tasks, Agenda Events, Members |
+| 4 | 23130284 | Nguyễn Thành Tài | Commercial Proposals, Sales Orders, Customer Invoices |
+| 5 | 23130094 | Bùi Anh Hậu | Contracts, Purchase Orders, Supplier Invoices |
+
+## 3. Cấu trúc thư mục
 
 - **Automation Testing Project - Group 03:** Chứa các Automation Script/Test Suite của thành viên.
 - **Test Report - Group 03:** Chứa báo cáo kết quả kiểm thử và các file log thực thi.
@@ -22,7 +32,7 @@ Các Automation Test Case tập trung kiểm tra thao tác CRUD (Create, Read, U
 
 Các script được đặt tên theo chức năng để thuận tiện cho việc quản lý và tích hợp.
 
-## 3. Yêu cầu môi trường
+## 4. Yêu cầu môi trường
 
 - Máy tính có kết nối Internet.
 - Trình duyệt Google Chrome.
@@ -31,7 +41,7 @@ Các script được đặt tên theo chức năng để thuận tiện cho vi�
 
 **Lưu ý:** Dự án sử dụng Katalon Recorder dưới dạng extension trình duyệt, không yêu cầu tự xây dựng backend hoặc cài đặt Katalon Studio.
 
-## 4. Hướng dẫn chạy Automation Test
+## 5. Hướng dẫn chạy Automation Test
 
 ### Bước 1: Tải project
 
@@ -68,7 +78,7 @@ Katalon Recorder cung cấp ba chế độ thực thi:
 
 Khuyến nghị chạy riêng từng Test Suite để kiểm tra trước, sau đó chạy toàn bộ các suite để thực hiện kiểm thử tích hợp.
 
-## 5. Kết quả kiểm thử
+## 6. Kết quả kiểm thử
 
 Sau khi chạy, kiểm tra trạng thái các Test Case và log trong Katalon Recorder.
 
@@ -84,7 +94,7 @@ Kết quả tổng hợp, thời gian thực thi và danh sách các Test Case k
 
 Ảnh chụp màn hình minh chứng quá trình chạy kiểm thử được lưu tại `Envidence - Group03`.
 
-## 6. Lưu ý khi thực thi
+## 7. Lưu ý khi thực thi
 
 - Website Dolibarr Demo là môi trường trực tuyến; dữ liệu và cấu hình có thể thay đổi.
 - Một số Test Case yêu cầu chuẩn bị dữ liệu trước khi chạy.
@@ -93,7 +103,7 @@ Kết quả tổng hợp, thời gian thực thi và danh sách các Test Case k
 - Nếu Test Case thất bại, cần đối chiếu Expected Result, Actual Result và log để xác định nguyên nhân.
 - Nên chạy lại các trường hợp thất bại để kiểm tra tính ổn định của Automation Script.
 
-## 7. Tài liệu tham khảo
+## 8. Tài liệu tham khảo
 
 - Dolibarr Demo: https://demo.dolibarr.org/
 - Katalon Recorder: https://katalon.com/
