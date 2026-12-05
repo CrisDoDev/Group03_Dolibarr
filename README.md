@@ -21,7 +21,7 @@ Các Automation Test Case tập trung kiểm tra thao tác CRUD (Create, Read, U
 | 2 | 23130372 | Trần Anh Tuấn | Contacts, Services, Categories/Tags |
 | 3 | 23130139 | Vũ Quang Huy | Project Tasks, Agenda Events, Members |
 | 4 | 23130284 | Nguyễn Thành Tài | Commercial Proposals, Sales Orders, Customer Invoices |
-| 5 | 23130094 | Bùi Anh Hậu | Contracts, Purchase Orders, Supplier Invoices |
+| 5 | 23130094 | Bùi Ánh Hậu | Contracts, Purchase Orders, Supplier Invoices |
 
 ## 3. Cấu trúc thư mục
 
